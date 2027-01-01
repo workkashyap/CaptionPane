@@ -9,9 +9,12 @@ No time limit, no account, nothing uploaded.</p>
 <a href="https://apps.microsoft.com/detail/9NCWZ59W3XC5?mode=direct&cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get CaptionPane from the Microsoft Store"></a>
 </p>
 
+<p align="center">▶ <a href="https://youtu.be/rZWTxCjz9G4"><b>Watch the 44-second demo on YouTube</b></a></p>
+
 <p align="center">
 <a href="https://captionpane.com/?utm_source=github&utm_medium=referral">Website</a> ·
 <a href="https://captionpane.com/guides.html?utm_source=github&utm_medium=referral">Guides</a> ·
+<a href="https://www.youtube.com/@captionpane">YouTube</a> ·
 <a href="https://captionpane.com/privacy.html">Privacy</a> ·
 <a href="../../issues">Report a problem or suggest an idea</a>
 </p>
@@ -50,17 +53,29 @@ Use it for Zoom, Microsoft Teams, Google Meet, YouTube, online classes, lectures
 
 ![High contrast captions](images/high-contrast.png)
 
+**The caption window**
+
+![CaptionPane caption window with the newest words in yellow](images/caption-window.png)
+
 **The menu**
 
 ![CaptionPane menu next to the clock](images/tray-menu.png)
 
-## Videos
+## Watch on YouTube
 
-| 44-second demo | How to use it (2:31) | Subtitles on any video (1:45) |
+[![CaptionPane on YouTube](images/youtube-channel.png)](https://www.youtube.com/@captionpane)
+
+All videos are on the **[CaptionPane YouTube channel](https://www.youtube.com/@captionpane)**.
+
+| [44-second demo](https://youtu.be/rZWTxCjz9G4) | [How to use CaptionPane (2:31)](https://youtu.be/WIqT86kenoU) | [Subtitles on any video (1:45)](https://youtu.be/X2kSx1OX61Y) |
 |---|---|---|
 | [![Demo video](images/video-demo.png)](https://youtu.be/rZWTxCjz9G4) | [![How to use CaptionPane](images/video-how-to-use.jpg)](https://youtu.be/WIqT86kenoU) | [![Subtitles tutorial](images/video-subtitles-tutorial.jpg)](https://youtu.be/X2kSx1OX61Y) |
 
-Short clips: [subtitles on any video](https://youtube.com/shorts/suWGNfcrM1Y) · [save a transcript of a call](https://youtube.com/shorts/bhOUvty8QsE)
+**Short clips**
+
+| [Live subtitles on any video](https://youtube.com/shorts/suWGNfcrM1Y) | [Save a transcript of your Zoom call](https://youtube.com/shorts/bhOUvty8QsE) |
+|---|---|
+| <a href="https://youtube.com/shorts/suWGNfcrM1Y"><img src="images/short-subtitles.png" width="220" alt="Short: live subtitles on any video"></a> | <a href="https://youtube.com/shorts/bhOUvty8QsE"><img src="images/short-transcript.png" width="220" alt="Short: save a transcript of a call"></a> |
 
 The video files are also in the [videos](videos) folder. They were made before version 1.2.2, so new words are not shown in yellow in the subtitles.
 
