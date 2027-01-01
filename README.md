@@ -14,6 +14,7 @@ No time limit, no account, nothing uploaded.</p>
 <p align="center">
 <a href="https://captionpane.com/?utm_source=github&utm_medium=referral">Website</a> ·
 <a href="https://captionpane.com/guides.html?utm_source=github&utm_medium=referral">Guides</a> ·
+<a href="https://captionpane.com/blog.html?utm_source=github&utm_medium=referral">Blog</a> ·
 <a href="https://www.youtube.com/@captionpane">YouTube</a> ·
 <a href="https://captionpane.com/privacy.html">Privacy</a> ·
 <a href="../../issues/1">Suggest a feature</a> ·
@@ -24,7 +25,20 @@ No time limit, no account, nothing uploaded.</p>
 <a href="https://captionpane.com/?utm_source=github&utm_medium=referral#donate"><img src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-PayPal-FFDD00?style=for-the-badge&labelColor=2563EB" alt="Buy me a coffee with PayPal"></a>
 </p>
 
-![A live transcript you can scroll, copy and save](images/live-transcript.png)
+![Your turn: the exact words stay on your screen when someone asks you something](images/your-turn.png)
+
+## New in version 1.3
+
+Released on January 1, 2027.
+
+- **Name and word alerts:** get a note on screen when someone says your name, or any word you choose
+- **"Your turn" card:** when someone asks you something, the exact words stay on screen until you close them
+- **My tasks:** one click turns that question into a task, sorted by meeting, with your own notes
+- **Snap:** press `Ctrl` + `Alt` + `S` to save a picture of a slide together with the words being said, and add your own text and arrows
+- **Bookmarks:** mark an important moment with `Ctrl` + `Alt` + `B`
+- **Search:** find a word in all the transcripts you have saved
+- **Meeting start:** captions can start by themselves when a meeting begins. This is off until you turn it on.
+- **A new look** for every window and menu, in dark and light
 
 ## What it does
 
@@ -44,8 +58,8 @@ Use it for Zoom, Microsoft Teams, Google Meet, YouTube, online classes, lectures
 
 | | How CaptionPane helps |
 |---|---|
-| **Work meetings** | Scroll back to what was said and save the transcript. No bot joins the call. |
-| **Online classes** | Read along with the teacher and keep the text for revision. |
+| **Work meetings** | See when someone asks you something, keep it as a task, and scroll back to what was said. No bot joins the call. |
+| **Online classes** | Read along with the teacher, and save slides together with the explanation. |
 | **Deaf or hard of hearing** | Large text, high contrast and captions for anything the PC plays. |
 | **English learners** | See the English words while you hear them. |
 | **Videos without subtitles** | Put live subtitles on top of the video. |
@@ -66,29 +80,27 @@ Read the full comparison: [CaptionPane vs Windows Live Captions](https://caption
 
 ## Pictures
 
-**Subtitles in your video calls**
+**Snap: keep the slide and the words**
 
-![Subtitles over a video call](images/subtitles-in-video-call.png)
+![Snap saves a slide with your note and the words being said](images/snap.png)
 
-**Subtitles when a video has none**
+**My tasks: what people asked you, by meeting**
 
-![Subtitles over a film](images/subtitles-on-film.png)
+![My tasks window](images/my-tasks.png)
 
-**Subtitles over an online lesson**
+**Subtitles over any video or call**
 
-![Subtitles over a video lesson](images/subtitles-over-video.png)
+![Subtitles over a film](images/subtitles.png)
 
-**High contrast**
+![Subtitles in a video call](images/subtitles-in-calls.png)
 
-![High contrast captions](images/high-contrast.png)
+**A live transcript**
 
-**The caption window**
+![A live transcript you can scroll, copy and save](images/transcript.png)
 
-![CaptionPane caption window with the newest words in yellow](images/caption-window.png)
+**Dark or light, and one small menu**
 
-**The menu**
-
-![CaptionPane menu next to the clock](images/tray-menu.png)
+![Dark and light windows and the menu](images/dark-light-menu.png)
 
 ## Watch on YouTube
 
@@ -100,24 +112,25 @@ All videos are on the **[CaptionPane YouTube channel](https://www.youtube.com/@c
 |---|---|---|
 | [![Demo video](images/video-demo.png)](https://youtu.be/rZWTxCjz9G4) | [![How to use CaptionPane](images/video-how-to-use.jpg)](https://youtu.be/WIqT86kenoU) | [![Subtitles tutorial](images/video-subtitles-tutorial.jpg)](https://youtu.be/X2kSx1OX61Y) |
 
-**Short clips**
+**New: two one-minute Shorts to play along with**
+
+| [They said your name in the meeting. You weren't listening.](https://youtube.com/shorts/kp747IC1Mdk) | [Memory test: what did Tom just say?](https://youtube.com/shorts/9LdW9bor0DU) |
+|---|---|
+| <a href="https://youtube.com/shorts/kp747IC1Mdk"><img src="images/short-your-turn.jpg" width="220" alt="Short: they said your name in the meeting"></a> | <a href="https://youtube.com/shorts/9LdW9bor0DU"><img src="images/short-memory-test.jpg" width="220" alt="Short: memory test"></a> |
+
+**More short clips**
 
 | [Live subtitles on any video](https://youtube.com/shorts/suWGNfcrM1Y) | [Save a transcript of your Zoom call](https://youtube.com/shorts/bhOUvty8QsE) |
 |---|---|
 | <a href="https://youtube.com/shorts/suWGNfcrM1Y"><img src="images/short-subtitles.png" width="220" alt="Short: live subtitles on any video"></a> | <a href="https://youtube.com/shorts/bhOUvty8QsE"><img src="images/short-transcript.png" width="220" alt="Short: save a transcript of a call"></a> |
 
-The video files are also in the [videos](videos) folder. They were made before version 1.2.2, so new words are not shown in yellow in the subtitles.
+The video files are also in the [videos](videos) folder. Videos made before version 1.3 still show the older design.
 
-## What we plan for version 1.3
+## From the blog
 
-We are working on these. They are not in the app yet, and the list may change:
-
-- **Name and word alerts:** get a pop-up when someone says your name or a word you choose
-- **Bookmarks:** mark an important moment with one shortcut
-- **Search old transcripts:** find a word in everything you have saved
-- **Meeting start:** captions start by themselves when a meeting begins
-
-There is no release date. We release it only when it is tested and stable.
+- [How to get notified when someone says your name in a meeting](https://captionpane.com/get-notified-when-your-name-is-said-in-a-meeting.html?utm_source=github&utm_medium=referral)
+- [How to save slides from an online meeting, with what was said about them](https://captionpane.com/save-slides-and-notes-from-online-meetings.html?utm_source=github&utm_medium=referral)
+- [How to follow fast meetings when English isn't your first language](https://captionpane.com/follow-meetings-in-english-as-a-second-language.html?utm_source=github&utm_medium=referral)
 
 ## What should we build next?
 
@@ -136,7 +149,7 @@ Tell us what you need. **[Vote or suggest a feature here](../../issues/1)**: add
 
 ## Privacy
 
-Speech is turned into text on your PC by Windows. CaptionPane records no audio and uploads nothing. Transcripts are saved only if you turn that on, as text files in your Documents folder. Captions are hidden from screen sharing by default.
+Speech is turned into text on your PC by Windows. CaptionPane records no audio and uploads nothing. Transcripts are saved only if you turn that on, as text files in your Documents folder. Snaps and tasks stay on your PC too. Captions are hidden from screen sharing by default.
 
 ## Good to know
 
