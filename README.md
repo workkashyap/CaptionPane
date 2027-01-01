@@ -29,7 +29,7 @@ No time limit, no account, nothing uploaded.</p>
 
 ## New in version 1.3
 
-Released on January 1, 2027.
+Released on January 1, 2027. [Full release notes](https://captionpane.com/whats-new.html?utm_source=github&utm_medium=referral)
 
 - **Name and word alerts:** get a note on screen when someone says your name, or any word you choose
 - **"Your turn" card:** when someone asks you something, the exact words stay on screen until you close them
@@ -126,8 +126,16 @@ All videos are on the **[CaptionPane YouTube channel](https://www.youtube.com/@c
 
 The video files are also in the [videos](videos) folder. Videos made before version 1.3 still show the older design.
 
+## Guides
+
+- [Free live subtitles for any video on a Windows 11 PC](https://captionpane.com/live-subtitles-on-screen-windows-11.html?utm_source=github&utm_medium=referral)
+- [Free live transcription of computer audio](https://captionpane.com/free-live-transcript-windows-11.html?utm_source=github&utm_medium=referral)
+- [How to save Windows 11 Live Captions to a text file](https://captionpane.com/save-live-captions-as-text-windows-11.html?utm_source=github&utm_medium=referral)
+- [Windows 11 Live Captions not working? 9 fixes](https://captionpane.com/live-captions-not-working-windows-11.html?utm_source=github&utm_medium=referral)
+
 ## From the blog
 
+- [How to turn questions in a meeting into tasks](https://captionpane.com/turn-meeting-questions-into-tasks.html?utm_source=github&utm_medium=referral)
 - [How to get notified when someone says your name in a meeting](https://captionpane.com/get-notified-when-your-name-is-said-in-a-meeting.html?utm_source=github&utm_medium=referral)
 - [How to save slides from an online meeting, with what was said about them](https://captionpane.com/save-slides-and-notes-from-online-meetings.html?utm_source=github&utm_medium=referral)
 - [How to follow fast meetings when English isn't your first language](https://captionpane.com/follow-meetings-in-english-as-a-second-language.html?utm_source=github&utm_medium=referral)
