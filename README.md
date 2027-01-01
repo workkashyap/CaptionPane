@@ -16,7 +16,12 @@ No time limit, no account, nothing uploaded.</p>
 <a href="https://captionpane.com/guides.html?utm_source=github&utm_medium=referral">Guides</a> ·
 <a href="https://www.youtube.com/@captionpane">YouTube</a> ·
 <a href="https://captionpane.com/privacy.html">Privacy</a> ·
-<a href="../../issues">Report a problem or suggest an idea</a>
+<a href="../../issues/1">Suggest a feature</a> ·
+<a href="../../issues">Report a problem</a>
+</p>
+
+<p align="center">
+<a href="https://captionpane.com/?utm_source=github&utm_medium=referral#donate"><img src="https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee-PayPal-FFDD00?style=for-the-badge&labelColor=2563EB" alt="Buy me a coffee with PayPal"></a>
 </p>
 
 ![A live transcript you can scroll, copy and save](images/live-transcript.png)
@@ -34,6 +39,30 @@ Windows 11 has Live Captions built in, but the text disappears as you read it. C
 - **Start and stop** with `Ctrl` + `Alt` + `C`
 
 Use it for Zoom, Microsoft Teams, Google Meet, YouTube, online classes, lectures, webinars, podcasts and live streams. It helps if you are deaf or hard of hearing, or if English is not your first language.
+
+## Who it is for
+
+| | How CaptionPane helps |
+|---|---|
+| **Work meetings** | Scroll back to what was said and save the transcript. No bot joins the call. |
+| **Online classes** | Read along with the teacher and keep the text for revision. |
+| **Deaf or hard of hearing** | Large text, high contrast and captions for anything the PC plays. |
+| **English learners** | See the English words while you hear them. |
+| **Videos without subtitles** | Put live subtitles on top of the video. |
+| **Quiet places** | Turn the sound very low or wear headphones, and read instead. |
+
+## CaptionPane and Windows Live Captions
+
+CaptionPane does not replace Windows Live Captions. It uses it and adds more:
+
+- One scrollable transcript, so you don't lose what you missed
+- Copy everything, or save it as a text file with times
+- See-through subtitles you can move and resize, with 2 or 3 lines
+- New words in yellow, finished words in white
+- A start and stop shortcut that works from any app
+- Keeps listening when you close the caption window
+
+Read the full comparison: [CaptionPane vs Windows Live Captions](https://captionpane.com/captionpane-vs-windows-live-captions.html?utm_source=github&utm_medium=referral).
 
 ## Pictures
 
@@ -79,6 +108,21 @@ All videos are on the **[CaptionPane YouTube channel](https://www.youtube.com/@c
 
 The video files are also in the [videos](videos) folder. They were made before version 1.2.2, so new words are not shown in yellow in the subtitles.
 
+## What we plan for version 1.3
+
+We are working on these. They are not in the app yet, and the list may change:
+
+- **Name and word alerts:** get a pop-up when someone says your name or a word you choose
+- **Bookmarks:** mark an important moment with one shortcut
+- **Search old transcripts:** find a word in everything you have saved
+- **Meeting start:** captions start by themselves when a meeting begins
+
+There is no release date. We release it only when it is tested and stable.
+
+## What should we build next?
+
+Tell us what you need. **[Vote or suggest a feature here](../../issues/1)**: add a 👍 to ideas you like, or write your own in a comment. The ideas people want most help us decide what to work on.
+
 ## Install
 
 1. Get CaptionPane from the [Microsoft Store](https://apps.microsoft.com/detail/9NCWZ59W3XC5?mode=direct&cid=github), or run:
@@ -100,6 +144,10 @@ Speech is turned into text on your PC by Windows. CaptionPane records no audio a
 - It captions the sound your PC plays and, if you turn it on, your own microphone. It is not made for captioning people talking in a room.
 - CaptionPane is not made by or affiliated with Microsoft.
 
-## Help and ideas
+## Report a problem
 
-Found a problem or want a feature? [Open an issue](../../issues) and tell us your CaptionPane version and what you were doing. Please don't post private transcripts.
+[Open an issue](../../issues/new) and tell us your CaptionPane version and what you were doing. Please don't post private transcripts.
+
+## Support CaptionPane
+
+CaptionPane is free, with no ads. If it helps you, you can [buy me a coffee with PayPal](https://captionpane.com/?utm_source=github&utm_medium=referral#donate) or give it a ⭐ on this page. Both are optional, and the app works the same either way.
