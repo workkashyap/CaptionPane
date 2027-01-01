@@ -9,7 +9,7 @@ No time limit, no account, nothing uploaded.</p>
 <a href="https://apps.microsoft.com/detail/9NCWZ59W3XC5?mode=direct&cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="220" alt="Get CaptionPane from the Microsoft Store"></a>
 </p>
 
-<p align="center">▶ <a href="https://youtu.be/rZWTxCjz9G4"><b>Watch the 44-second demo on YouTube</b></a></p>
+<p align="center">▶ <a href="https://youtu.be/eB7AKHMike0"><b>Watch the 45-second demo on YouTube</b></a></p>
 
 <p align="center">
 <a href="https://captionpane.com/?utm_source=github&utm_medium=referral">Website</a> ·
@@ -108,9 +108,9 @@ Read the full comparison: [CaptionPane vs Windows Live Captions](https://caption
 
 All videos are on the **[CaptionPane YouTube channel](https://www.youtube.com/@captionpane)**.
 
-| [44-second demo](https://youtu.be/rZWTxCjz9G4) | [How to use CaptionPane (2:31)](https://youtu.be/WIqT86kenoU) | [Subtitles on any video (1:45)](https://youtu.be/X2kSx1OX61Y) |
+| [45-second demo](https://youtu.be/eB7AKHMike0) | [How to use CaptionPane (2:02)](https://youtu.be/_yZya7J7sjU) | [Subtitles on any video (1:45)](https://youtu.be/X2kSx1OX61Y) |
 |---|---|---|
-| [![Demo video](images/video-demo.png)](https://youtu.be/rZWTxCjz9G4) | [![How to use CaptionPane](images/video-how-to-use.jpg)](https://youtu.be/WIqT86kenoU) | [![Subtitles tutorial](images/video-subtitles-tutorial.jpg)](https://youtu.be/X2kSx1OX61Y) |
+| [![Demo video](images/video-demo.jpg)](https://youtu.be/eB7AKHMike0) | [![How to use CaptionPane](images/video-how-to-use.jpg)](https://youtu.be/_yZya7J7sjU) | [![Subtitles tutorial](images/video-subtitles-tutorial.jpg)](https://youtu.be/X2kSx1OX61Y) |
 
 **New: two one-minute Shorts to play along with**
 
